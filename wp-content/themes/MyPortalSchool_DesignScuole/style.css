@@ -2,7 +2,7 @@
 Theme Name: MyPortal School - Design Scuole Italia
 Author: Dipartimento per la trasformazione digitale - Presidenza del Consiglio dei Ministri
 Description: Design Scuole Italia è il tema di WordPress per i siti delle Scuole Italiane. Rispetta le linee guida di design dell’Agenzia per l’Italia digitale rilasciare dal Team per la Trasformazione Digitale. Utilizza Bootstrap Italia. Basato sul precedente lavoro di Marco Buttarini.
-Version: 2.3.0
+Version: 2.3.1
 License: AGPL 3.0 or later
 Text Domain: design_scuole_italia
 */
@@ -250,81 +250,6 @@ Template:	design-scuole-wordpress-theme-main
 .card.card-home-preview .card-home-preview__footer--event .card-event-dates-content p {
 	margin: 0;
 	line-height: 1.25;
-}
-
-/* Single post hero: flex invece di title-img absolute */
-.article-title.article-title-flex {
-	position: relative;
-	height: auto;
-	min-height: 0;
-	max-height: 520px;
-	display: block;
-	padding: 0;
-	overflow: hidden;
-}
-.article-title.article-title-flex .article-title-flex__row {
-	height: auto;
-	min-height: 0;
-}
-.article-title.article-title-flex .article-title-author-container {
-	padding-top: 0;
-	padding-bottom: 0;
-	justify-content: flex-start;
-	align-self: flex-start;
-	gap: 1.5rem;
-}
-.article-title.article-title-flex .title-content {
-	padding-right: 1rem;
-}
-.article-title.article-title-flex .article-title-flex__media-col {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-}
-.article-title.article-title-flex .article-title-flex__media {
-	margin: 0;
-	width: 100%;
-	background: #e7eaed;
-	border-radius: 4px;
-	overflow: hidden;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	min-height: 220px;
-}
-.article-title.article-title-flex .article-title-flex__media img {
-	display: block;
-	width: 100%;
-	height: auto;
-	max-height: 440px;
-	object-fit: contain;
-	object-position: center;
-}
-@media (max-width: 767.98px) {
-	.article-title.article-title-flex {
-		max-height: none;
-		padding: 0;
-		overflow: visible;
-	}
-	.article-title.article-title-flex .article-title-flex__media-col {
-		margin-bottom: 1.25rem;
-	}
-	.article-title.article-title-flex .article-title-flex__media {
-		margin: 0 -15px;
-		width: calc(100% + 30px);
-		max-width: none;
-		border-radius: 0;
-		min-height: 180px;
-	}
-	.article-title.article-title-flex .article-title-flex__media img {
-		max-height: 320px;
-	}
-	.article-title.article-title-flex .article-title-author-container {
-		gap: 1rem;
-	}
-	.article-title.article-title-flex .title-content {
-		padding-right: 0;
-	}
 }
 
 /* Shortcode mps_lista_contenuti */
