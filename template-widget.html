@@ -1,0 +1,138 @@
+<style>
+.mps-ind{
+  box-sizing:border-box;
+  max-width:1100px;
+  margin:0 auto;
+  padding:12px 20px 48px;
+  background:#f6f7fb;
+  color:#1c2333;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.5;
+  --mps-ind-bg:#f6f7fb;
+  --mps-ind-surface:#ffffff;
+  --mps-ind-text:#1c2333;
+  --mps-ind-muted:#5b6478;
+  --mps-ind-border:#e1e4ee;
+}
+.mps-ind,.mps-ind *,.mps-ind *::before,.mps-ind *::after{box-sizing:border-box}
+.mps-ind__intro{text-align:center;padding:40px 20px 8px}
+.mps-ind__school{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mps-ind-muted);font-weight:600}
+.mps-ind__title{margin:6px 0 0;font-size:clamp(1.8rem,5vw,2.6rem);font-weight:800;color:var(--mps-ind-text);line-height:1.2}
+.mps-ind__group{margin-top:32px}
+.mps-ind__group > h2{display:flex;align-items:center;gap:10px;font-size:1.05rem;margin:0 0 14px;font-weight:700;color:var(--mps-ind-text)}
+.mps-ind__group > h2::after{content:"";flex:1;height:1px;background:var(--mps-ind-border)}
+.mps-ind__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.mps-ind__card{background:var(--mps-ind-surface);border:1px solid var(--mps-ind-border);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border-top:6px solid var(--c);color:var(--mps-ind-text)}
+.mps-ind__top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 20px 16px;background:color-mix(in srgb,var(--c) 14%,var(--mps-ind-surface))}
+.mps-ind__acr{font-size:2.6rem;font-weight:900;line-height:1;letter-spacing:-.02em;color:var(--c)}
+.mps-ind__ico{width:76px;height:76px;border-radius:24px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 65%,#000));color:var(--on);display:grid;place-items:center;flex:none;box-shadow:0 6px 14px color-mix(in srgb,var(--c) 40%,transparent);transform:rotate(-4deg)}
+.mps-ind__ico svg{width:46px;height:46px;fill:currentColor}
+.mps-ind__body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.mps-ind__pill{align-self:flex-start;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--c);color:var(--on)}
+.mps-ind__card h3{margin:0;font-size:1.15rem;line-height:1.25;color:var(--mps-ind-text)}
+.mps-ind__card p{margin:0;color:var(--mps-ind-muted);font-size:.93rem}
+.mps-ind__opt{display:flex;gap:12px;align-items:center;margin-top:4px;padding:10px 12px;border-radius:14px;border:1.5px dashed var(--c);background:color-mix(in srgb,var(--c) 8%,var(--mps-ind-surface))}
+.mps-ind__opt .mps-ind__em{font-size:1.7rem;line-height:1}
+.mps-ind__opt small{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--c);font-weight:800}
+.mps-ind__opt strong{display:block;font-size:.95rem;line-height:1.25;color:var(--mps-ind-text)}
+.mps-ind__opt span{display:block;font-size:.82rem;color:var(--mps-ind-muted)}
+.mps-ind__spacer{flex:1}
+.mps-ind__info{align-self:flex-start;margin-top:4px;font-weight:700;font-size:.9rem;color:var(--c);text-decoration:none;border:2px solid var(--c);padding:7px 16px;border-radius:999px}
+.mps-ind__info:hover,.mps-ind__info:focus-visible{background:var(--c);color:var(--on);outline:none}
+</style>
+
+<div class="mps-ind">
+  <div class="mps-ind__intro">
+    <div class="mps-ind__school">IIS Morea Vivarelli · Fabriano</div>
+    <p class="mps-ind__title">Indirizzi di studio</p>
+  </div>
+
+  <section class="mps-ind__group">
+    <h2>Settore Tecnico Economico</h2>
+    <div class="mps-ind__grid">
+
+      <article class="mps-ind__card" style="--c:#c2255c;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">AFM</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><rect x="5" y="28" width="9" height="14" rx="2.5" opacity=".55"></rect><rect x="19" y="20" width="9" height="22" rx="2.5" opacity=".78"></rect><rect x="33" y="10" width="9" height="32" rx="2.5"></rect><circle cx="12" cy="12" r="8" opacity=".95"></circle><text x="12" y="17" text-anchor="middle" font-size="12" font-weight="800" font-family="system-ui,sans-serif" style="fill:var(--c)">€</text></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Economico</span>
+          <h3>Amministrazione, Finanza e Marketing</h3>
+          <p>Diventi esperto di gestione economica e giuridica dei processi aziendali: contabilità, fisco, banche e marketing.</p>
+          <div class="mps-ind__opt"><div class="mps-ind__em">💻</div><div><small>Opzione</small><strong>SIA · Sistemi Informativi Aziendali</strong><span>Dopo il biennio, informatica applicata all’azienda.</span></div></div>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#afm-info">Info</a>
+        </div>
+      </article>
+
+      <article class="mps-ind__card" style="--c:#0c8599;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">TUR</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><polygon points="44,5 4,21 18,27"></polygon><polygon points="44,5 18,27 24,43" opacity=".6"></polygon><polygon points="18,27 24,43 20,31" opacity=".35"></polygon></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Economico</span>
+          <h3>Turismo</h3>
+          <p>Operi in aziende ed enti del settore turistico e nella promozione del territorio, con lingue straniere e strumenti digitali.</p>
+          <div class="mps-ind__opt"><div class="mps-ind__em">⚽</div><div><small>Opzione</small><strong>Turismo con curvatura sportiva</strong><span>Il percorso di Turismo con un’impronta sportiva.</span></div></div>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#tur-info">Info</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="mps-ind__group">
+    <h2>Settore Tecnico Tecnologico</h2>
+    <div class="mps-ind__grid">
+
+      <article class="mps-ind__card" style="--c:#e8590c;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">CAT</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><rect x="9" y="22" width="30" height="20" rx="2" opacity=".6"></rect><polygon points="24,4 3,23 45,23"></polygon><rect x="19.5" y="29" width="9" height="13" rx="1.5" style="fill:var(--c)"></rect><rect x="31" y="27" width="5" height="5" rx="1" style="fill:var(--c)"></rect><rect x="12" y="27" width="5" height="5" rx="1" style="fill:var(--c)"></rect></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Tecnologico</span>
+          <h3>Costruzioni, Ambiente e Territorio</h3>
+          <p>Impari a progettare e rilevare, stimare e gestire cantieri, e a tutelare e valorizzare il territorio.</p>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#cat-info">Info</a>
+        </div>
+      </article>
+
+      <article class="mps-ind__card" style="--c:#a8710b;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">PTA</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><rect x="22.5" y="16" width="3" height="28" rx="1.5"></rect><ellipse cx="24" cy="8" rx="3.2" ry="6"></ellipse><ellipse cx="16.5" cy="17" rx="3" ry="6" transform="rotate(-35 16.5 17)" opacity=".75"></ellipse><ellipse cx="31.5" cy="17" rx="3" ry="6" transform="rotate(35 31.5 17)" opacity=".75"></ellipse><ellipse cx="16.5" cy="28" rx="3" ry="6" transform="rotate(-35 16.5 28)" opacity=".55"></ellipse><ellipse cx="31.5" cy="28" rx="3" ry="6" transform="rotate(35 31.5 28)" opacity=".55"></ellipse></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Tecnologico</span>
+          <h3>Produzioni e Trasformazioni Agrarie</h3>
+          <p>Organizzazione della produzione animale e vegetale, trasformazione e commercializzazione dei relativi prodotti.</p>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#pta-info">Info</a>
+        </div>
+      </article>
+
+      <article class="mps-ind__card" style="--c:#1971c2;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">GAT</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><circle cx="37" cy="11" r="5.5" opacity=".7"></circle><polygon points="2,42 17,14 28,32 34,23 46,42"></polygon><polygon points="17,14 12.5,23 17,20.5 21.5,23" opacity=".45"></polygon></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Tecnologico</span>
+          <h3>Gestione dell’Ambiente e del Territorio</h3>
+          <p>Conservazione e tutela del patrimonio ambientale e paesaggistico, per la cura e la rilevazione del suo stato di salute.</p>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#gat-info">Info</a>
+        </div>
+      </article>
+
+      <article class="mps-ind__card" style="--c:#7048e8;--on:#fff">
+        <div class="mps-ind__top"><div class="mps-ind__acr">VE</div>
+          <div class="mps-ind__ico"><svg viewBox="0 0 48 48"><path d="M25 14V8" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"></path><path d="M25 10c4-6 11-5 14-1-4 5-11 5-14 1z" opacity=".7"></path><circle cx="14" cy="20" r="5.5" opacity=".6"></circle><circle cx="25" cy="20" r="5.5"></circle><circle cx="36" cy="20" r="5.5" opacity=".6"></circle><circle cx="19.5" cy="30" r="5.5"></circle><circle cx="30.5" cy="30" r="5.5" opacity=".6"></circle><circle cx="25" cy="40" r="5.5"></circle></svg></div></div>
+        <div class="mps-ind__body">
+          <span class="mps-ind__pill">Tecnico Tecnologico</span>
+          <h3>Viticoltura ed Enologia</h3>
+          <p>Produzioni vitivinicole ed enologiche, loro trasformazione e commercializzazione.</p>
+          <div class="mps-ind__opt"><div class="mps-ind__em">🍷</div><div><small>Sesto anno · post-diploma (1 anno)</small><strong>Enotecnico</strong><span>Con un anno di studio post-diploma in Viticoltura ed Enologia si ottiene la qualifica di Enotecnico.</span></div></div>
+          <div class="mps-ind__spacer"></div>
+          <a class="mps-ind__info" href="#ve-info">Info</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+</div>
